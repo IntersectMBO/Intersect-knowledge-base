@@ -85,7 +85,7 @@
 * [Annual member meetings (AMM)](intersect-membership/annual-member-meetings-amm/README.md)
   * [2026 Annual Members Meeting](intersect-membership/annual-member-meetings-amm/2026-annual-members-meeting/README.md)
     * [FAQ](intersect-membership/annual-member-meetings-amm/2026-annual-members-meeting/faq.md)
-    * [Intersect 2027 Goals](updates/intersect-2026-goals.md)
+    * [Intersect 2027 Goals](updates/intersect-2027-goals.md)
   * [2025 Annual Members Meeting](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/README.md)
     * [FAQ](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/faq.md)
     * [AMM - Intersect Development Update - 2025 Report](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/intersect-development-update-2025-report.md)
@@ -149,7 +149,7 @@
 * [Product Curation - Updates](updates/product-curation-updates.md)
 * [Open Source Office - Updates](updates/open-source-office-updates.md)
 * [Intersect development updates](updates/intersect-development-updates.md)
-* [Intersect 2027 Goals](updates/intersect-2026-goals.md)
+* [Intersect 2027 Goals](updates/intersect-2027-goals.md)
 
 ## Intersect Team
 

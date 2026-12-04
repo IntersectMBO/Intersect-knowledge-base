@@ -8,7 +8,7 @@ Intersect is a member-based organization tasked with ensuring the Cardano ecosys
 
 ## Intersect Purpose
 
-Cardano’s strength lies in its community’s ability to self-organize. Intersect exists to help coordinate efforts to address the most significant needs in Cardano today that require consensus, facilitating essential functions that have no single owner but are critical for the network’s progress.&#x20;
+Cardano’s strength lies in its community’s ability to self-organize. Intersect exists to help coordinate efforts to address the most significant needs in Cardano today that require consensus, facilitating essential functions that have no single owner but are critical for the network’s progress.
 
 We create shared understanding, standards, and shared direction, reducing fragmentation and competing interests.
 
@@ -80,4 +80,4 @@ Ensuring Intersect remains lean, focused and capable of delivering on its respon
 * 3.2 Internal rhythm and ways of working
 * 3.3 Organisational sustainability
 
-See more details [here](updates/intersect-2026-goals.md)
+See more details [here](updates/intersect-2027-goals.md)

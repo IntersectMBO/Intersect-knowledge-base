@@ -5,7 +5,7 @@ description: 'Intersect: Where Individuals come together to drive Cardano forwar
 # AMM - Intersect Purpose, 3 years mission and vision & 2026 goals
 
 {% hint style="info" %}
-View updated post-AMM refined version [here](../../../updates/intersect-2026-goals.md)
+View updated post-AMM refined version [here](../../../updates/intersect-2027-goals.md)
 {% endhint %}
 
 ## Context about this document
@@ -35,11 +35,9 @@ While a constitution and on-chain voting provide the formal structure, a third e
 
 Coordination and consolidation of processes are critical to allow distributed decision making to work efficiently and effectively, especially in a global ecosystem like Cardano.
 
-
-
 ### Intersect Purpose: Why does Intersect need to exist
 
-Cardano’s strength lies in its community’s ability to self-organize. Intersect exists to help coordinate efforts to address the most significant needs in Cardano today that require consensus, facilitating essential functions that have no single owner but are critical for the network’s progress.&#x20;
+Cardano’s strength lies in its community’s ability to self-organize. Intersect exists to help coordinate efforts to address the most significant needs in Cardano today that require consensus, facilitating essential functions that have no single owner but are critical for the network’s progress.
 
 We create shared understanding, standards, and shared direction, reducing fragmentation and competing interests.
 
@@ -83,13 +81,11 @@ The foundation for a world governed in harmony by the people.
 
 Cardano’s decentralised governance is the most advanced example for the world of coordinated human constructive collaboration towards a shared better future. Intersect’s coordination of individuals and organizations has created a strong self-supporting culture for individuals to work together.
 
-
-
 ***
 
 ## 2026 Goals
 
-Intersect’s 2026 goals focus on the areas where the organization provides the most essential value to Cardano: coordinating critical governance processes, enabling member-led delivery, and acting as a transparent and reliable administrator of community funds.&#x20;
+Intersect’s 2026 goals focus on the areas where the organization provides the most essential value to Cardano: coordinating critical governance processes, enabling member-led delivery, and acting as a transparent and reliable administrator of community funds.
 
 These goals recognise the scale of what lies ahead, the many unknowns still emerging in Cardano’s decentralized governance model, and the need to pioneer solutions together with the community. They provide clear direction without assuming central authority, and they reflect Intersect’s commitment to service, transparency and predictable delivery as Cardano continues to mature.
 
@@ -134,7 +130,7 @@ Strengthening Intersect as an entry point to contributing to Cardano, and improv
 * Through the Intersect Steering Committee publish clear, consistent governance documentation covering committees, working groups, and election processes
 * Through the Intersect Steering Committee establish a shared planning calendar for committees and working groups to align budget, roadmap and governance cycles
 * Introduce standardised guidance for working groups and committees to ensure consistency of documentation and delivery
-* Strengthen the pipeline from members → working groups → committees → board&#x20;
+* Strengthen the pipeline from members → working groups → committees → board
 
 #### 2.3 Member engagement and visibility
 
@@ -167,8 +163,6 @@ Ensuring Intersect remains lean, focused and capable of delivering on its respon
 
 Intersect becomes a simpler, clearer and more effective coordination layer for Cardano, with stronger processes, empowered members and a reliable delivery assurance function.
 
-
-
 ***
 
 ## Intersect’s key principles
@@ -192,21 +186,17 @@ Intersect becomes a simpler, clearer and more effective coordination layer for C
 
 ### Member based organization - our members
 
-Cardano on-chain governance needs off-chain discussion and coordination to properly serve the people. We are a member-based organization (MBO) because our mission and value depend on collective ownership, shared governance, and community participation.&#x20;
+Cardano on-chain governance needs off-chain discussion and coordination to properly serve the people. We are a member-based organization (MBO) because our mission and value depend on collective ownership, shared governance, and community participation.
 
 * Members aren’t just customers or beneficiaries, they are stakeholders.
 * Members bring diverse perspectives, expertise, and lived experiences. Better problem-solving, more representative governance, and fewer blind spots in decision-making.
 * The organization exists to serve its members, not to maximize profit or external shareholder value. So incentives stay aligned with the long-term goals of the community.
 * A member-based structure amplifies collective advocacy. The organization can influence policy, standards, or industry direction with the weight of its membership behind it.
-* We give voices to each members via our one-member-one-vote voting&#x20;
-
-
+* We give voices to each members via our one-member-one-vote voting
 
 Intersect is simply an aggregation and coordination point. Without the people, who have the expertise, who are interested and passionate about making Cardano better, Intersect can’t provide any value. So Intersect as an organization needs to ensure its structure is easy to navigate and use, so that these people can connect their effort and provide value to the ecosystem.
 
 Intersect members have the right to vote who sit in which committee and on the Intersect board, so deciding who has the right expertise for the task. Members, via their discussions and work, are the one providing the recommendations to bring Cardano, and Intersect with it, forward, playing a critical role in the ecosystem. Without their effort, today the Cardano ecosystem would not even have the right to self-govern.
-
-
 
 ### Committees and working groups
 
@@ -215,7 +205,7 @@ Intersect members have the right to vote who sit in which committee and on the I
 In Intersect, we open paths for participation to any contributor, from the least committed one who has little time to those who take on critical roles. We do this via options for participation related to detailed subjects.
 
 \
-Working groups, which can be created by any member or directly via the committees, are the core places where hands-on work happens, where detailed proposals are created, and where members and associates alike, as well as external contributors, can come together with a common task.&#x20;
+Working groups, which can be created by any member or directly via the committees, are the core places where hands-on work happens, where detailed proposals are created, and where members and associates alike, as well as external contributors, can come together with a common task.
 
 Committees are the formal member-elected bodies, where voting members represent Intersect as an organization in relation to the remit they have assigned. They discuss the broader needs of the Cardano ecosystem to arrive at a proposed solution, which could lead to a formal proposal in Cardano’s on-chain’s governance. To do this they meet regularly, work hands-on or might create dedicated working groups, and ultimately they vote on what proposal to bring forward.
 
