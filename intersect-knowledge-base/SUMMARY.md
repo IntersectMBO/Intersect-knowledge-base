@@ -86,6 +86,7 @@
   * [2026 Annual Members Meeting](intersect-membership/annual-member-meetings-amm/2026-annual-members-meeting/README.md)
     * [FAQ](intersect-membership/annual-member-meetings-amm/2026-annual-members-meeting/faq.md)
     * [Intersect 2027 Goals](updates/intersect-2027-goals.md)
+    * [AMM - Intersect Year In Review  2026 Report](intersect-membership/annual-member-meetings-amm/2026-annual-members-meeting/amm-intersect-year-in-review-2026-report.md)
   * [2025 Annual Members Meeting](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/README.md)
     * [FAQ](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/faq.md)
     * [AMM - Intersect Development Update - 2025 Report](intersect-membership/annual-member-meetings-amm/2025-annual-members-meeting/intersect-development-update-2025-report.md)
