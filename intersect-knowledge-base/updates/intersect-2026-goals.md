@@ -1,80 +1,135 @@
-# Intersect 2026 Goals
+# Intersect 2027 Goals
 
-Intersect’s 2026 goals focus on the areas where the organization provides the most essential value to Cardano: coordinating critical governance processes, enabling member-led delivery, and acting as a transparent and reliable administrator of community funds.
+Intersect's 2027 goals focus on three core responsibilities where the organisation provides essential value to Cardano: stewarding critical infrastructure and coordinating its evolution, facilitating decentralized governance and the delivery of community-approved initiatives, and strengthening a sustainable, member-led organisation that enables wider ecosystem participation and collaboration.
 
-These goals recognise the scale of what lies ahead, the many unknowns still emerging in Cardano’s decentralized governance model, and the need to pioneer solutions together with the community. They provide clear direction without assuming central authority, and they reflect Intersect’s commitment to service, transparency and predictable delivery as Cardano continues to mature.
+As Cardano evolves towards a more decentralized, multi-client and polycentric ecosystem, Intersect's role is to provide the stewardship, coordination, continuity and operational support needed for the network and its governance to function effectively. Intersect will remain impartial between ecosystem actors while actively driving critical outcomes where network security, resilience, continuity or effective governance require decisive action. This includes enabling independent centers of excellence while ensuring that authority and decision-making remain distributed across the community.
 
-## 1. Governance and technical coordination <a href="#id-1.-governance-and-technical-coordination" id="id-1.-governance-and-technical-coordination"></a>
+These goals provide strategic direction for 2027, supported by tangible deliverables and improvements. They reflect Intersect's commitment to neutrality, transparency, accountability and responsible stewardship, while supporting the long-term objectives of Cardano's 2030 strategy.
 
-Strengthening the processes, standards and technical coordination that enable Cardano to be effective and efficient as a decentralized ecosystem.
+### 1. Core infrastructure and technical stewardship
 
-### **1.1 Budget, roadmap and vision cycles**
+Related Cardano 2030 Pillars:
 
-* Through the Cardano Budget Committee coordinate the delivery of a fully standardised and clearly communicated 2026 budget cycle, and complete preparation for the 2027 budget
-* Through the Cardano Product Committee coordinate the delivery of an refined 2030 long term strategy and refreshed 2027 tactical roadmap through open, committee-driven processes&#x20;
-* Administer Cardano budget info actions and Treasury withdrawals with transparent reporting, milestone verification and consistent delivery assurance&#x20;
+* Primary: Pillar 1 – Infrastructure & Research Excellence
+* Secondary: Pillar 5 – Ecosystem Sustainability & Resilience
 
-### **1.2 Critical upgrades, resilience and open source**
+Stewarding Cardano's core infrastructure and coordinating its technical evolution to strengthen network security, resilience, continuity and decentralization.
 
-* Through the Cardano Technical Steering Committee facilitate coordination for network-wide critical upgrades with predictable timelines and clear communication to SPOs, DReps, developers and members
-* Collaborate closely with teams building different node implementations to increase alignment on upgrade pathways, development plans and long term maintainability
-* Maintain a robust, well-tested incident response and disaster recovery process across testnets and mainnet
-* Establish a stable contribution pipeline to core Cardano open source repos, improving documentation, review efficiency and onboarding
-* Expand the open source office to help external projects building on Cardano adopt shared standards and integrate more easily
+#### 1.1 Core infrastructure and technical evolution
 
-### **1.3 Governance standards and constitutional evolution**
+* Through the Cardano Technical Steering Committee, actively drive the coordination of critical network upgrades, including the Dijkstra transition and subsequent technical improvements, through transparent planning, evidence-based readiness assessments and clear stakeholder communication.
+* Support the stewardship and maintenance of Cardano's core open-source repositories, ensuring continuity, effective contribution processes and coordination between maintainers.
+* Facilitate technical collaboration across independent development teams, SPOs and ecosystem contributors to support the continued evolution of Cardano's infrastructure.
+* Improve the transparency and predictability of technical development through clearer coordination processes, shared technical priorities and communication of progress.
+* Establish clear technical readiness criteria, communicate evidence-based positions on critical network risks and enable the reprioritization of essential technical work through agreed coordination and contractual mechanisms, while respecting the decision-making authority of relevant ecosystem actors.
 
-* Through the Cardano Civics Committee and connected working groups, support improvements to Cardano’s governance standards, including
-  * Constitution amendment processes
-  * Constitutional Committee election facilitation
-  * Development of Cardano Problem Statements (CPS) or Improvement Proposals (CIPs)
-* Maintain and publish a clear, living map of governance processes for transparency and onboarding
+#### 1.2 Network security, resilience and incident preparedness
 
-## 2. Membership experience and member-led delivery <a href="#id-2.-membership-experience-and-member-led-delivery" id="id-2.-membership-experience-and-member-led-delivery"></a>
+* Strengthen Cardano's incident coordination framework, including updated response procedures, escalation mechanisms and clear responsibilities across relevant ecosystem participants.
+* Support ongoing incident preparedness through coordinated exercises, lessons learned and continuous improvements to response and recovery processes.
+* Facilitate the assessment and coordination of security initiatives that strengthen the resilience and reliability of Cardano's core infrastructure.
+* Improve collaboration and communication between technical teams, SPOs and governance stakeholders during critical network events.
+* Maintain a baseline 24/7 incident response capability, supported by clear operational procedures, escalation mechanisms and regular preparedness exercises.
+* Strengthen proactive security and repository stewardship through AI-assisted capabilities and a sustainable bug bounty program.
+* Contribute to the establishment of a coordinated ecosystem-wide security capability through collaboration with independent ecosystem partners, subject to appropriate funding and approvals.
 
-Strengthening Intersect as an entry point to contributing to Cardano, and improving the structures that enable members to contribute easily, be recognized, and deliver value to the Cardano ecosystem.
+#### 1.3 Client diversity and distributed technical ownership
 
-### **2.1 Membership clarity and value**
+* Facilitate collaboration between teams developing and maintaining different Cardano node implementations, supporting shared standards and compatible upgrade pathways.
+* Support the development of technical coordination mechanisms that enable multiple node implementations to operate reliably within the Cardano network.
+* Strengthen open-source participation, contributor onboarding and technical documentation to enable a broader and more diverse group of contributors.
+* Encourage independent technical ownership and sustainable maintenance models, reducing reliance on individual organisations or development teams.
+* Establish and promote transparent node diversity guidelines, readiness criteria and coordination mechanisms that support network resilience without favoring individual node implementations.
 
-* Through the Membership and Community Committee deliver clearly differentiated membership offerings across individuals, enterprises, education, associates and key ecosystem actors Success looks like: New Academic and "Key stakeholder" tiers Enhanced Enterprise and Individual membership offer
-* Launch a refreshed onboarding pathway so new members understand participation routes from day one. (At its core, members can surface challenges and problems, deliberate solutions with their peers, and propose changes to the broader Cardano community with sponsored Governance Actions.)
-* Improve visibility of membership benefits, expectations and opportunities for contribution
+### 2. Governance coordination and community-approved delivery
 
-### **2.2 Committees, working groups and elections**
+Related Cardano 2030 Pillars:
 
-* Through the Intersect Steering Committee publish clear, consistent governance documentation covering committees, working groups. (Strengthen the pipeline from members → working groups → committees → board)&#x20;
+* Primary: Pillar 3 – Governance
+* Secondary: Pillar 5 – Ecosystem Sustainability & Resilience
 
-### **2.3 Member engagement and visibility**
+Strengthening Cardano's decentralized governance through transparent processes, effective coordination and reliable administration of community-approved initiatives.
 
-* Deliver a predictable cadence of member events, quarterly calls and open coordination sessions&#x20;
-* Through the Intersect Steering Committee establish a shared planning calendar for committees and working groups to align budget, roadmap and governance cycles
-* Launch a publicly accessible Intersect roadmap showing active initiatives, responsible groups and timelines&#x20;
-* Introduce standardised guidance for working groups and committees to ensure consistency of documentation and delivery
+#### 2.1 Governance processes and constitutional evolution
 
-## 3. Organisational excellence and delivery assurance <a href="#id-3.-organisational-excellence-and-delivery-assurance" id="id-3.-organisational-excellence-and-delivery-assurance"></a>
+* Through the relevant committees and working groups, facilitate improvements to Cardano's governance processes, standards and supporting documentation.
+* Support community-led constitutional evolution, including the coordination of constitutional governance actions, deliberation and related processes.
+* Facilitate Constitutional Committee elections and other relevant governance activities through transparent, accessible and well-communicated processes.
+* Strengthen the guidance, tools and coordination mechanisms available to DReps, SPOs and other governance participants to support informed and effective participation.
+* Develop governance-as-a-service as a clearly defined offering, enabling independent ecosystem organizations and technical teams to access effective governance coordination, processes and operational support, with clear service outcomes and value delivered.
 
-Ensuring Intersect remains lean, focused and capable of delivering on its responsibilities with absolute clarity.
+#### 2.2 Strategic planning and sustainable budget processes
 
-### **3.1 Administration Services**
+* Through the relevant committees, facilitate the continued development and refinement of Cardano's long-term strategy and tactical priorities, connecting annual objectives with the Cardano 2030 Vision.
+* Coordinate a transparent, structured and repeatable Cardano budget process that connects Treasury allocations with strategic objectives, ecosystem needs and measurable outcomes.
+* Support the development of consistent processes for proposal submission, evaluation, community deliberation and governance decision-making.
+* Strengthen coordination between strategic planning, budget development and funded initiatives, enabling clearer prioritisation and more effective use of Treasury resources.
+* Build on the 2027 budget cycle to establish a sustainable framework for future annual budget planning, incorporating community feedback, lessons learned and continuous process improvements.
 
-* Strengthen the administration function to become a reliable, professional, self sustaining business function
-* Provide transparent reporting and consistent milestone verification supported by on-chain reporting
-* Provide immutable, objective record of delivery outputs from treasury funds. Building trust in administration, and vendor competencies and capability
-* Improve support for vendors and funded teams through clearer templates, guidance and communication
-* Efficient, procurement service which safeguards Intersect, the community and treasury funds, whilst fostering innovation.&#x20;
+#### 2.3 Administration and delivery assurance
 
-### **3.2 Internal rhythm and ways of working**
+* Strengthen Intersect's administrator function to support the reliable implementation of community-approved Treasury initiatives, within clearly defined mandates and responsibilities.
+* Provide transparent and consistent procurement, contracting, milestone verification and payment processes that safeguard Treasury resources and support effective delivery.
+* Improve accountability through accessible reporting of financial activity, milestones, delivery progress and outcomes, supported by verifiable records where appropriate.
+* Improve the experience of funded teams and vendors through clearer processes, guidance, templates and communication.
+* Develop a more scalable and sustainable administration model that supports independent delivery and contributes to the long-term resilience of Cardano's Treasury funding ecosystem.
+* Strengthen a non-exclusive administration model based on clearly agreed terms, responsibilities and delivery expectations, enabling other capable organizations to provide administration services as the ecosystem matures.
 
-* Strengthen internal decision making, compliance and operational systems to support predictable delivery.
-* Finalise a lightweight internal rhythm for planning, retrospectives and decision making. Having capacity to react to shifting landscapes and ecosystem needs.
-* Reinforce an internal culture which reflects Intersect's principles anchored around integrity, collaborative ownership, purposeful delivery and an ecosystem-first approach.
+### 3. Membership, institutional effectiveness and sustainability
 
-### **3.3 Organisational sustainability**
+Related Cardano 2030 Pillars:
 
-* Build upon a high-trust People & Culture vertical that provides clarity, cohesion, compliance and capability building across all departments, aligned to the Intersect's vision.
-* Maintain a clear funding runway aligned with the 2026 budget request
-* Keep Intersect lean effective and focused on its essential functions: member services, technical coordination and treasury administration
+* Primary: Pillar 4 – Community & Ecosystem Growth
+* Secondary: Pillar 5 – Ecosystem Sustainability & Resilience
 
-## Summary: 2026 in one sentence <a href="#summary-2026-in-one-sentence" id="summary-2026-in-one-sentence"></a>
+Strengthening Intersect as a lean, effective and sustainable member-led organisation that empowers participation, supports collaboration and enables an increasingly independent Cardano ecosystem.
 
-Intersect becomes a simpler, clearer and more effective coordination layer for Cardano, with stronger processes, empowered members and a reliable delivery assurance function.
+#### 3.1 Membership offering, experience and engagement
+
+* Subject to the relevant approvals, implement and promote the enhanced membership offering, with clearer value, benefits and opportunities for individual, enterprise and other membership categories.
+* Improve member onboarding, services and engagement pathways, helping members understand how to participate, contribute and influence Intersect's activities.
+* Strengthen member communication and community engagement through improved digital platforms, outreach, events and ongoing opportunities for interaction.
+* Grow Intersect's membership towards 1,000 members by the end of 2027, prioritizing meaningful participation, member retention and the diversity of active contributors across the ecosystem.
+* Improve the visibility and recognition of members' contributions, reinforcing the value of participation and collaboration within Intersect.
+* Establish a membership engagement baseline and regularly assess active participation, member retention and the effectiveness of membership services and engagement initiatives.
+
+#### 3.2 Member-led governance and committee effectiveness
+
+* Complete and implement the review and reform of Intersect's committee and working group structures, improving the clarity of mandates, responsibilities and decision-making processes.
+* Strengthen committee effectiveness through improved operational frameworks, documentation, facilitation and support for members.
+* Facilitate transparent and accessible Committee and Board elections, supporting representative participation and continuity in member-led governance.
+* Improve coordination and collaboration between committees, working groups and members to reduce duplication, strengthen alignment and enable more effective delivery.
+* Establish clearer mechanisms for members to identify challenges, develop proposals and contribute to Intersect's direction and activities.
+
+#### 3.3 Organisational performance and operational excellence
+
+* Maintain a lean, effective and accountable organisation, with clear responsibilities, priorities and decision-making processes.
+* Strengthen organisational planning, performance management and internal collaboration to improve delivery against agreed objectives.
+* Improve operational systems, tools and processes to support efficiency, responsiveness and consistent service delivery.
+* Maintain effective financial management, compliance and transparent organisational reporting to ensure responsible stewardship of resources.
+* Develop the capabilities, people and organisational culture needed to support Intersect's evolving responsibilities and long-term effectiveness.
+* Continuously assess organizational structure, roles, resources and delivery models to improve cost and value effectiveness, reduce unnecessary duplication and ensure capacity remains aligned with Intersect's strategic priorities.
+* Strengthen organizational accountability through measurable delivery outcomes, regular performance reviews and quarterly reporting against agreed priorities.
+
+#### 3.4 Financial sustainability and ecosystem independence
+
+* Strengthen Intersect's financial sustainability through responsible budgeting, continuous cost-value assessment, prudent financial reserves and expenditure aligned with available funding and authorized operating budgets.
+* Explore sustainable revenue opportunities through membership, administration, governance-as-a-service and other activities aligned with Intersect's purpose and impartiality, reducing long-term reliance on Cardano Treasury funding without assuming unvalidated revenue.
+* Support the development and independence of specialised ecosystem functions and initiatives, enabling responsibilities to transition to other capable organisations where appropriate.
+* Enable a polycentric ecosystem built around independent and accountable centers of excellence, encouraging the consolidation of overlapping capabilities where this improves delivery speed, efficiency and resilience without creating single points of control.
+* Ensure that new responsibilities and mandates are supported by clear scope, appropriate authority, adequate resources and sustainable operating models.
+
+#### 3.5 Regulatory and policy advocacy
+
+* Support the establishment of a dedicated regulatory and policy advocacy capability that strengthens Cardano's ability to participate in and contribute to relevant regulatory and public policy discussions.
+* Explore appropriate independent organizational, governance and funding arrangements that enable this capability to operate sustainably while protecting Intersect's institutional neutrality and limiting unnecessary legal and regulatory exposure.
+* Support the development of a targeted program of engagement with policymakers, regulators, industry bodies and other relevant stakeholders.
+* Establish clear objectives and measures of effectiveness to assess the value delivered to the Cardano ecosystem before considering further expansion.
+
+<br>
+
+### Summary: 2027 in one sentence
+
+Intersect strengthens Cardano's ability to govern, maintain and evolve itself by actively stewarding critical infrastructure, enabling effective decentralized governance and community-approved delivery, and empowering a sustainable, member-led and increasingly independent ecosystem.
+
+<br>
