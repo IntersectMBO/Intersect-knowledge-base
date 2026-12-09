@@ -151,6 +151,7 @@
 * [Open Source Office - Updates](updates/open-source-office-updates.md)
 * [Intersect development updates](updates/intersect-development-updates.md)
 * [Intersect 2027 Goals](updates/intersect-2027-goals.md)
+* [Important security notice about your Intersect Members Area account](updates/important-security-notice-about-your-intersect-members-area-account.md)
 
 ## Intersect Team
 
