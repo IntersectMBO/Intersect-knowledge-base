@@ -1,16 +1,14 @@
 # Important security notice about your Intersect Members Area account
 
-On 6 and 7 December 2026, in which an unauthorised person accessed and copied personal data. Your account was among those held on the affected system, so we are contacting you as a precaution.
-
-Below we explain what happened, what information was involved, what we are doing about it and what you can do to protect yourself.
+On December 6 and 7 2026, an unauthorized person accessed and copied personal data. Below we explain what happened, what information was involved, what we are doing about it and what you can do to protect yourself.
 
 ## What happened
 
-On 7 December 2026, we became aware that an unauthorised third party exploited a vulnerability in custom application programming interface (API) code in the backend system supporting the Intersect Members Area, which handles member accounts, memberships, payments, voting and committee rewards. The attack took place on 6 and 7 December 2026.
+On December 7 2026, we became aware that an unauthorized third party exploited a vulnerability in custom application programming interface (API) code in the backend system supporting the Intersect Members Area, which handles member accounts, memberships, payments, voting and committee rewards. The attack took place on December 6 2026 and December 7 2026.
 
 The attacker exploited this vulnerability to obtain an administrator’s password-reset token and take over the account; this gave the attacker access to the secrets stored in the backend, including the database credentials.&#x20;
 
-We took the affected system offline at 07:04 (UK time) on 7 December 2026, which ended the attacker’s access to it. Because the attacker also obtained keys used by the system, we have replaced those keys as well. We have started a forensic investigation with independent specialists, supported by our technical service provider.
+We took the affected system offline at 07:04 UTC on December 7 2026, which ended the attacker’s access to it. Because the attacker also obtained keys used by the system, we have replaced those keys as well. We have started a forensic investigation with independent specialists, supported by our technical service provider.
 
 ## What information was affected
 
@@ -61,16 +59,16 @@ We have sent each member an email with full details of actions that can be taken
 
 ## Membership badges
 
-The attacker removed the information that allows wallets and blockchain explorers to display membership badges, so your badge may not display correctly at present. The original information remains recorded on the blockchain, and we are working to restore it. The attacker also obtained a key that can create badges under our NFT policy; accordingly, we have stopped issuing NFTs under that policy and will issue future badges under a new one. We no longer recognise any NFT created under the old policy on or after 6 December 2026.&#x20;
+The attacker removed the information that allows wallets and blockchain explorers to display membership badges, so your badge may not display correctly at present. The original information remains recorded on the blockchain, and we are working to restore it. The attacker also obtained a key that can create badges under our NFT policy; accordingly, we have stopped issuing NFTs under that policy and will issue future badges under a new one. We no longer recognize any NFT created under the old policy on or after December 6 2026.&#x20;
 
 Because the attacker controls the records that wallets read NFT details from, any name, image or link your wallet shows for a CIP-68 NFT may come from the attacker. Do not click links or open files shown in your wallet or on blockchain explorers for these badges. Older badges in the CIP-25 format are not affected.
 
 ## Further information and support
 
-We will send you a further update by 17th December 2026 and will contact you directly if you need to take further steps. Updates will also be published on our website: intersectmbo.org
+We will send you a further update by December 17 2026 and will contact you directly if you need to take further steps. Updates will also be published on our website: intersectmbo.org
 
 If you have questions, or receive a message you think may be suspicious, please contact our dedicated support team at support@intersectmbo.org . You can also contact our data protection contact via [dataprotection@intersectmbo.org](mailto:dataprotection@intersectmbo.org).
 
-We are sorry for this incident and the concern it may cause. We recognise our responsibility to protect the information you have entrusted to us, and we will keep you informed as our investigation continues.
+We are sorry for this incident and the concern it may cause. We recognize our responsibility to protect the information you have entrusted to us, and we will keep you informed as our investigation continues.
 
 <br>
