@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Privacy Policy
 
 Last updated September 25, 2025
@@ -90,7 +94,7 @@ Insofar as we employ the services of service providers to implement or fulfil an
 
 ## **7. Security Of Data**
 
-We use reasonable technical and organizational methods to store and safeguard your information, for example, by password protecting (via usernames and passwords unique to you) certain parts of the Product and by using SSL encryption and firewalls to protect against unauthorized access, disclosure, alteration or destruction. When we disclose your personal data to third parties for any of the purposes set out in section 6 above we require the recipient to use equivalent measures to ensure the security of the data entrusted to them, However, please note that this is not a guarantee that such information may not be accessed, disclosed, altered or destroyed by breach of such firewalls and secure server software.&#x20;
+We use reasonable technical and organizational methods to store and safeguard your information, for example, by password protecting (via usernames and passwords unique to you) certain parts of the Product and by using SSL encryption and firewalls to protect against unauthorized access, disclosure, alteration or destruction. When we disclose your personal data to third parties for any of the purposes set out in section 6 above we require the recipient to use equivalent measures to ensure the security of the data entrusted to them, However, please note that this is not a guarantee that such information may not be accessed, disclosed, altered or destroyed by breach of such firewalls and secure server software.
 
 At present your data is stored in AWS. Whilst we will use all reasonable efforts to safeguard your information, you acknowledge that data transmissions over the internet cannot be guaranteed to be 100% secure and for this reason we cannot guarantee the security or integrity of any Personal Information that is transferred from you or to you via the internet and as such, any information you transfer to Company is done at your own risk.
 
