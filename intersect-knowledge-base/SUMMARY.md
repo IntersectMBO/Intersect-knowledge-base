@@ -209,6 +209,10 @@
 
 ## Archive
 
+```yaml
+hidden: true
+```
+
 * [Cardano Budget Archive](archive/cardano-budget-archive/README.md)
   * [Cardano Budget Submission](archive/cardano-budget-archive/cardano-budget-submission/README.md)
     * [Budget Info Action FAQs](archive/cardano-budget-archive/cardano-budget-submission/budget-info-action-faqs.md)
