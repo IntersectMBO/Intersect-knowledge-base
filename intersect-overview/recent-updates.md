@@ -1,6 +1,6 @@
 ## 🔄 Recently Updated Pages
 
-_Updated on 2026-12-15 09:10 UTC_
+_Updated on 2026-12-16 09:08 UTC_
 
 - [intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/cookie-policy](https://docs.intersectmbo.org/intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/cookie-policy)
 - [intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/privacy-policy/README](https://docs.intersectmbo.org/intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/privacy-policy/README)
