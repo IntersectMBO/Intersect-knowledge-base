@@ -24,19 +24,19 @@ Payment providers may send us transaction references, payment status and limited
 
 If you pay in ada, we may check the public Cardano blockchain for a wallet address, transaction identifier, amount and time to match a payment to your membership. A wallet address may identify you when linked to your account.
 
-How we use and share information
+## How we use and share information
 
 Where the EU or UK GDPR applies, we rely on the following legal grounds. We aim to use only what each service needs. Please tell us if your details change.
 
 ### Why we use your information
 
-* Membership and payments. We use account details, payment confirmations and eligibility information where necessary to provide the membership, event or other service you request under our contract with you, or to take steps at your request before entering a contract.
-* Reward claims. If you apply for a reward, we may need to verify your identity and collect payment and tax details to assess your claim and pay you. If we cannot verify your eligibility, we may be unable to pay the reward.
-* Community participation. We use nominations, contact details and participation records to organise committees, working groups and votes. We check who is eligible to vote and keep records of participation and results. Our legitimate interests are to check eligibility, run fair processes and maintain reliable governance records.
-* Conduct reports. We may use conduct reports to assess the concern, investigate what happened and decide what action to take under our community rules. This process is separate from whistleblowing and from complaints about how we use personal information.
-* Support and security. We use correspondence, sign-in records and technical logs to answer questions, prevent misuse, investigate incidents and protect accounts. These are our legitimate interests and those of our members.
-* Website analytics and marketing. We rely on your consent where it is required for optional analytics or promotional emails. You can contact us to withdraw your consent at any time.
-* Legal obligations. We use relevant records to comply with applicable accounting and tax duties, respond to rights requests and make legally required notifications. We may also keep relevant evidence to establish or defend legal claims in our legitimate interests.
+* **Membership and payments**. We use account details, payment confirmations and eligibility information where necessary to provide the membership, event or other service you request under our contract with you, or to take steps at your request before entering a contract.
+* **Reward claims**. If you apply for a reward, we may need to verify your identity and collect payment and tax details to assess your claim and pay you. If we cannot verify your eligibility, we may be unable to pay the reward.
+* **Community participation**. We use nominations, contact details and participation records to organise committees, working groups and votes. We check who is eligible to vote and keep records of participation and results. Our legitimate interests are to check eligibility, run fair processes and maintain reliable governance records.
+* **Conduct reports**. We may use conduct reports to assess the concern, investigate what happened and decide what action to take under our community rules. This process is separate from whistleblowing and from complaints about how we use personal information.
+* **Support and security**. We use correspondence, sign-in records and technical logs to answer questions, prevent misuse, investigate incidents and protect accounts. These are our legitimate interests and those of our members.
+* **Website analytics and marketing**. We rely on your consent where it is required for optional analytics or promotional emails. You can contact us to withdraw your consent at any time.
+* **Legal obligations**. We use relevant records to comply with applicable accounting and tax duties, respond to rights requests and make legally required notifications. We may also keep relevant evidence to establish or defend legal claims in our legitimate interests.
 
 ### Who receives your information?
 
@@ -62,7 +62,7 @@ Our approach is to limit collection and access to what is needed, keep records a
 
 ### Your right to object
 
-You can object to direct marketing at any time, including related profiling. If you do, we must stop using your information for that purpose. You can also object to processing based on legitimate interests for reasons relating to your situation. We must then stop unless we can show compelling legitimate grounds that override your interests, rights and freedoms or we need the information for legal claims. Email [dataprotection@intersectmbo.org](mailto:dataprotection@intersectmbo.org) to object.
+**You can object to direct marketing at any time, including related profiling. If you do, we must stop using your information for that purpose. You can also object to processing based on legitimate interests for reasons relating to your situation. We must then stop unless we can show compelling legitimate grounds that override your interests, rights and freedoms or we need the information for legal claims. Email** [**dataprotection@intersectmbo.org**](mailto:dataprotection@intersectmbo.org) **to object.**
 
 ### Your other privacy rights
 
