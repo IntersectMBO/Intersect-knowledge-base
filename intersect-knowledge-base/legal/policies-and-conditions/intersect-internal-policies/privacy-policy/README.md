@@ -1,3 +1,8 @@
+---
+tags:
+  - v1-dated-16-12-2026
+---
+
 # Privacy and Data Protection Policy
 
 This notice explains how Intersect uses your personal information when you visit the Intersect website, the Knowledge Base or the Members Area. It also applies when you take part in community activities or contact us. It covers information you give us, information we collect when you use a service and information we receive from other sources. If a service is temporarily unavailable, this notice still covers the information we hold about you.
