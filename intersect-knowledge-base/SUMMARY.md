@@ -153,6 +153,7 @@
 * [Intersect 2027 Goals](updates/intersect-2027-goals.md)
 * [Important security notice about your Intersect Members Area account](updates/important-security-notice-about-your-intersect-members-area-account/README.md)
   * [Security Notice FAQs](updates/important-security-notice-about-your-intersect-members-area-account/security-notice-faqs.md)
+  * [Dec 17, 2026 - Update on the Intersect Members Area security incident](updates/important-security-notice-about-your-intersect-members-area-account/dec-17-2026-update-on-the-intersect-members-area-security-incident.md)
 
 ## Intersect Team
 
