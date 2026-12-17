@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Data Access and Confidentiality Policy
 
 ## Purpose and Scope

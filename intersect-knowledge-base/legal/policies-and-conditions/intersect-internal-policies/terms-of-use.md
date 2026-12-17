@@ -1,7 +1,3 @@
----
-hidden: true
----
-
 # Terms of Use
 
 These Terms of Use (“Terms”) set forth the binding legal agreement between you and Intersect, (“**Company**”, “**we**”, “**us**”, or “**our**”). These Terms govern your use of this website and all of the related websites, mobile apps, products and services offered by Company and its affiliated entities including our plug-ins and browser extensions (collectively, the "**Products**").
