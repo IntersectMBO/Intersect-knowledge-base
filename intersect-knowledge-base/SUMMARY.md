@@ -181,7 +181,6 @@
 * [Policies and conditions](legal/policies-and-conditions/README.md)
   * [General Policies](legal/policies-and-conditions/intersect-internal-policies/README.md)
     * [Terms of Use](legal/policies-and-conditions/intersect-internal-policies/terms-of-use.md)
-    * [Cookie Policy](legal/policies-and-conditions/intersect-internal-policies/cookie-policy.md)
     * [Director Conflict of Interest](legal/policies-and-conditions/intersect-internal-policies/conflict-of-intereset.md)
     * [Privacy and Data Protection Policy](legal/policies-and-conditions/intersect-internal-policies/privacy-policy/README.md)
       * [Candidate Privacy Policy](legal/policies-and-conditions/intersect-internal-policies/privacy-policy/candidate-privacy-policy.md)
