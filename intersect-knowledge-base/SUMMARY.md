@@ -183,7 +183,6 @@
     * [Terms of Use](legal/policies-and-conditions/intersect-internal-policies/terms-of-use.md)
     * [Director Conflict of Interest](legal/policies-and-conditions/intersect-internal-policies/conflict-of-intereset.md)
     * [Privacy and Data Protection Policy](legal/policies-and-conditions/intersect-internal-policies/privacy-policy.md)
-    * [Data Access and Confidentiality Policy](legal/policies-and-conditions/intersect-internal-policies/data-access-and-confidentiality-policy.md)
     * [Intellectual Property Rights Policy](legal/policies-and-conditions/intersect-internal-policies/intellectual-property-rights-policy.md)
     * [Intersect Open-Source Antitrust Statement](legal/policies-and-conditions/intersect-internal-policies/intersect-open-source-antitrust-statement.md)
   * [Intersect Members Policies](legal/policies-and-conditions/intersect-members-policies/README.md)
