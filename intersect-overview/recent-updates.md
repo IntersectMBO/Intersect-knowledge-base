@@ -1,6 +1,6 @@
 ## 🔄 Recently Updated Pages
 
-_Updated on 2026-12-18 09:07 UTC_
+_Updated on 2026-12-19 09:06 UTC_
 
 - [intersect-knowledge-base/intersect-team/closed-positions/executive-director/executive-director-recruitment-process](https://docs.intersectmbo.org/intersect-knowledge-base/intersect-team/closed-positions/executive-director/executive-director-recruitment-process)
 - [intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/cookie-policy](https://docs.intersectmbo.org/intersect-knowledge-base/legal/policies-and-conditions/intersect-internal-policies/cookie-policy)
